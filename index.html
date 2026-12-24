@@ -1189,10 +1189,11 @@ a:focus-visible,button:focus-visible { outline-offset:4px; }
             <p class="kicker">FINTECH PRODUCT • PWA • FIREBASE AUTHENTICATION</p>
             <h2 class="section-title">PiggySweep: Goal-Based Personal Finance Planning</h2>
             <p class="section-intro">
-                A mobile-first personal finance product combining income and expense tracking, budgets,
-                savings goals, investment monitoring, financial learning and playful engagement.
-                Built first with HTML/CSS/JavaScript, evolved into a PWA and packaged with Capacitor
-                for Android testing.
+                A mobile-first personal finance product that connects goal planning, income, daily expenses,
+                category budgets, savings, investment tracking, spending analysis, smart alerts,
+                financial learning and account tools in one guided experience. Built with HTML/CSS/JavaScript,
+                deployed as a PWA, secured AI and market services through a Cloudflare Worker, and packaged
+                with Capacitor for Android builds and device validation.
             </p>
         </div>
 
@@ -1205,8 +1206,9 @@ a:focus-visible,button:focus-visible { outline-offset:4px; }
                 <p>
                     Defined the product concept, user journey and functional scope for PiggySweep, a responsive PWA with a five-step
                     financial onboarding journey, My Money dashboard, expense and budget tracking,
-                    savings-goal planning, investment monitoring, financial-health indicators, a Play Zone with
-                    money quizzes and game-based challenges, and a Support &amp; Feedback experience with Write to Us.
+                    savings-goal planning, investment monitoring, financial-health indicators, spending-analysis dashboards, Piggy overspending alerts, Smart Alerts and Notification Centre,
+                    a Help Centre, Play Zone with Money Quiz / Coin Matching / Savings Quest, profile and account tools,
+                    backup and restore, and a Support &amp; Feedback experience with Write to Us.
                     Worked across Technical Product Owner and Business Analyst responsibilities by shaping
                     features, outlining user workflows, clarifying business rules and translating product needs
                     into functional behaviour. Used structured natural-language prompts and iterative instructions
@@ -1269,9 +1271,14 @@ a:focus-visible,button:focus-visible { outline-offset:4px; }
                 <p>Financial records stay in browser Local Storage. JSON export and import support manual backup and restoration without a Firestore financial-data store.</p>
             </article>
             <article class="card">
+                <div class="card-icon">👤</div>
+                <h3>Profile &amp; Account Controls</h3>
+                <p>My Profile includes account details and available account actions such as password management, backup/restore, reset-data and account deletion flows, with confirmation steps around destructive actions.</p>
+            </article>
+            <article class="card">
                 <div class="card-icon">🤖</div>
                 <h3>Piggy AI: Secure Assistant</h3>
-                <p>Gemini-powered conversational assistance routed through a Cloudflare Worker, with protected API access and context-aware responses using app financial summaries where supported. The assistant is designed for financial education and planning support, not personalized investment advice.</p>
+                <p>Gemini-powered conversational assistance routed through a Cloudflare Worker, with the API key kept server-side, Firebase-authenticated access and rate limiting. It can use saved financial summaries for supported questions and is designed for educational budgeting and planning—not personalized investment advice. Response quality, INR formatting and edge-case handling are part of ongoing QA.</p>
             </article>
             <article class="card">
                 <div class="card-icon">📉</div>
@@ -1281,12 +1288,12 @@ a:focus-visible,button:focus-visible { outline-offset:4px; }
             <article class="card">
                 <div class="card-icon">🔔</div>
                 <h3>Smart Alerts &amp; Notification Centre</h3>
-                <p>Budget and spending awareness alerts, dashboard plan warnings and a notification centre help surface relevant money-management reminders and app updates.</p>
+                <p>Smart spending alerts and category-budget monitoring surface threshold warnings (including 75%, 90% and 100% usage states), overspending notices, monthly-plan warnings and Piggy-themed nudges through the app's Notification Centre.</p>
             </article>
             <article class="card">
                 <div class="card-icon">❔</div>
                 <h3>Help Centre &amp; In-App Guidance</h3>
-                <p>A built-in Help Centre provides feature guidance and support information, making key app workflows easier to understand from within PiggySweep.</p>
+                <p>A built-in Help Centre and in-app guidance explain key modules and user workflows, helping users navigate the finance tools and understand app features without leaving PiggySweep.</p>
             </article>
             <article class="card">
                 <div class="card-icon">📱</div>
@@ -1318,10 +1325,10 @@ a:focus-visible,button:focus-visible { outline-offset:4px; }
                 <p class="kicker">PRODUCT DIFFERENTIATION</p>
                 <h3 style="font-size:22px;color:#0f172a">More than an expense tracker</h3>
                 <p class="section-intro">
-                    PiggySweep is designed to connect the full personal-finance journey: plan what matters,
-                    understand where money goes, monitor investments, respond to budget risks and build better
-                    money habits. Instead of treating these as disconnected screens, it brings them together
-                    in one guided experience.
+                    PiggySweep brings together the full personal-finance journey: set goals, plan a monthly budget,
+                    record actual daily spending, compare planned and actual amounts, monitor investment entries,
+                    respond to threshold and overspending alerts, learn through interactive games and manage
+                    account data with backup/restore tools—all within one mobile-first experience.
                 </p>
             </div>
             <div class="cards">
@@ -1393,7 +1400,7 @@ a:focus-visible,button:focus-visible { outline-offset:4px; }
                 </p>
                 <p style="font-size:13px;color:#536176;text-align:center;margin-top:8px">
                     Mobile route: PWA web assets → Capacitor Android container → Android Studio build and device testing.
-                    Feedback route: Write to Us form → configured Formspree endpoint → support inbox (configuration and delivery test pending).
+                    Feedback route: Write to Us form → configured Formspree endpoint → support inbox (delivery depends on endpoint configuration and final end-to-end verification).
                 </p>
             </div>
         </div>
@@ -1425,7 +1432,7 @@ a:focus-visible,button:focus-visible { outline-offset:4px; }
                 <div>
                     <h3>From user feedback to product improvement</h3>
                     <p>The Write to Us form supports four feedback types: bug report, improvement, new feature and general feedback. Users provide a subject, description and reply email. The form can generate a reference number and include selected diagnostic context such as app version, platform, device/browser, screen size, current screen and submission time. Passwords are not included.</p>
-                    <p style="margin-top:10px">Write to Us is designed to route structured feedback through a dedicated Formspree endpoint to a support inbox. Endpoint configuration and end-to-end email delivery are being completed; users can copy their feedback draft while automated delivery is being validated.</p>
+                    <p style="margin-top:10px">Write to Us provides an in-app structured feedback experience for bug reports, improvements, feature requests and general feedback. The form and UI are implemented; end-to-end email delivery depends on the configured endpoint and still requires final delivery validation.</p>
                     <div class="pills"><span>Bug Reporting</span><span>Feature Requests</span><span>User Feedback</span><span>Reference ID</span><span>Diagnostic Context</span><span>Formspree Integration</span></div>
                 </div>
                 <div class="project-visual"><div style="font-size:72px">✉️</div></div>
@@ -1465,11 +1472,11 @@ a:focus-visible,button:focus-visible { outline-offset:4px; }
                 <article class="exp-row">
                     <div>
                         <div class="exp-date">PHASE 3</div>
-                        <div class="exp-company">IN PROGRESS • TESTING</div>
+                        <div class="exp-company">ANDROID VALIDATION • ONGOING</div>
                     </div>
                     <div>
                         <h3>Capacitor Packaging &amp; Android Testing</h3>
-                        <p>Moved the existing PWA into a Capacitor Android project and used Android Studio for build and mobile testing. Current validation focuses on mobile layout, navigation, authentication/session behaviour, local data persistence, profile handling, backup/restore and device-specific behaviour. This is Android testing; Play Store publishing is a separate future release step.</p>
+                        <p>Integrated the existing PWA into a Capacitor Android project and used Android Studio to generate debug builds and test the app on Android. Validation includes mobile layout, navigation, authentication, local data persistence, profile actions, backup/restore, market data, AI connectivity and device-specific behaviour. Android testing and final regression checks continue before release.</p>
                         <div class="tech-pills"><span>Capacitor</span><span>Android Studio</span><span>Device Testing</span></div>
                     </div>
                 </article>
@@ -1480,7 +1487,7 @@ a:focus-visible,button:focus-visible { outline-offset:4px; }
                     </div>
                     <div>
                         <h3>Release Readiness &amp; Mobile Publishing</h3>
-                        <p>Prepare the Android release build, app listing assets, privacy disclosures, signing and release checks, then publish through Google Play Console after testing and policy review. Publishing has not yet been completed.</p>
+                        <p>Release preparation includes a signed release build, app listing assets, privacy disclosures, signing and policy checks, followed by Google Play Console submission after final testing. Public Play Store publishing is not represented as completed.</p>
                         <div class="tech-pills"><span>Release Build</span><span>Google Play Console</span><span>Privacy &amp; Policy Review</span></div>
                     </div>
                 </article>
@@ -1514,17 +1521,18 @@ a:focus-visible,button:focus-visible { outline-offset:4px; }
         <div style="margin-top:25px;background:#ffffff;border:1px solid var(--line);border-radius:18px;padding:24px">
             <h3 style="margin-bottom:12px">PiggySweep Product Walkthrough</h3>
             <p style="margin-bottom:16px;color:var(--muted)">
-                Demonstrates the PWA experience, onboarding, financial dashboard, goals, budgets, Play Zone concepts,
-                profile and feedback workflow, local data handling and authentication. Android packaging and testing use Capacitor and Android Studio.
+                Walks through the product vision and core app experience: goal-based planning, income and expense tracking,
+                investment views, Piggy overspending alerts, Play Zone learning activities, profile/backup tools
+                and the current build/test status. Use the video as a visual product demonstration alongside the live PWA.
             </p>
             <video controls preload="metadata" playsinline aria-label="PiggySweep product walkthrough video" poster="piggysweep-demo-poster.jpg"
                    style="width:100%;border-radius:12px;border:1px solid var(--line);background:#0f172a">
-                <source src="piggysweep-demo.mp4" type="video/mp4">
+                <source src="piggysweep-demo(3).mp4" type="video/mp4">
                 Your browser does not support the video element.
             </video>
             <div style="margin-top:16px;padding:16px;background:#f8fafc;border:1px solid var(--line);border-radius:12px;font-size:13.5px;color:var(--muted);line-height:1.6">
                 <strong style="color:var(--cyan);display:block;margin-bottom:8px">▶ Demo overview</strong>
-                <p style="margin:0">A visual walkthrough of PiggySweep's onboarding, money dashboard, goals, daily expenses, budgets, investment tracking, Play Zone, profile and feedback experience. This video is presented as a visual demo and does not include voice-over narration.</p>
+                <p style="margin:0">A visual walkthrough of PiggySweep's goal planning, daily expenses and budget alerts, investments, Play Zone, profile/backup tools and product status. The demo includes feature slides and app visuals; it should be published beside the portfolio HTML using the same filename shown in the video source.</p>
             </div>
         </div>
     </div>
